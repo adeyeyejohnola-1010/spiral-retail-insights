@@ -2,6 +2,7 @@
 
 # overview
 An interactive retail analytics project exploring sales and profitability performance, product trends, regional revenue distribution, customer purchasing behaviour and payment patterns to uncover actionable business insights
+
 <img width="4321" height="7457" alt="spira profitabilityinsights" src="https://github.com/user-attachments/assets/392b99f4-aa1a-401c-b9bc-03cc4a7d941d" />
 
 ## Introduction
@@ -123,7 +124,6 @@ Promoting cross selling : Encouragng customers to purchase across multiple produ
  
  Providing targeted support, incentives, and training for salespersons with lower revenue to improve productivity and balance performance across the team.
 
-## Conclusion
 ## Conclusion
 
 This project provided a comprehensive view of retail sales and profitability performance, highlighting the factors influencing revenue across products, regions, customers and payment methods. The analysis revealed differences in product demand and revenue contribution, identified key-performing sales regions and customers, and uncovered seasonal patterns in sales activity.
