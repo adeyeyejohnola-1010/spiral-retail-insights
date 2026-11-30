@@ -122,3 +122,7 @@ Promoting cross selling : Encouragng customers to purchase across multiple produ
  Capitalizing on strong-performing products in each region and introduce them strategically into other regions to increase market penetration.
  
  Providing targeted support, incentives, and training for salespersons with lower revenue to improve productivity and balance performance across the team.
+
+## Conclusion
+
+Through this analysis, I identified that while the business performs well in key areas, it is overly dependent on a few major drivers. I believe that by diversifying revenue streams and making data-driven decisions, the business can achieve more stable and sustainable growth
