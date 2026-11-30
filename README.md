@@ -27,3 +27,85 @@ Decision-making is hindered by fragmented insights rather than a unified analyti
 
 my analysis addresses these challenges by consolidating critical data into a single, interactive platform, enabling stakeholders to identify performance gaps, mitigate risks, and uncover growth opportunities.
 
+## Project Structure
+
+Pre-Analysis Board → Where I defined objectives and analytical approach
+
+In-Analysis Board → Where I explored patterns and generated insights
+
+Dashboard Interface → Where I visualized key metrics
+
+Post-Analysis Board → Where I summarized findings and recommendations
+
+
+## in analysis and insights
+<img width="975" height="542" alt="project 1b" src="https://github.com/user-attachments/assets/b24d8037-bf25-48c1-b89b-c715f405d51d" />
+
+
+## IN ANALYSIS INSIGHTS OF SALES BY PRODUCT CATEGORY
+
+Beverages lead all product categories in both demand and revenue contribution, with dairy products, dried fruits, and nuts following as secondary contributors.
+## Implication
+ Revenue performance is highly concentrated in the beverages category, indicating a strong core driver of sales and a potential dependency risk if not diversified.
+
+## INANALYSIS OF PRODUCT PERFORMANCE BY QUANTITY AND REVENUE
+
+Coffee generated the highest revenue of $75,486, despite Curry Sauce recording the highest sales volume at 1,725 units. This indicates that high sales volume does not necessarily translate to the highest revenue. Marmalade recorded the lowest quantity sold (511 units) but generated $41,391 in revenue, suggesting a relatively high revenue contribution per unit.
+
+Coffee: Strongest revenue contributor, indicating good sales value despite ranking second in quantity.
+Curry Sauce: Highest-selling product by volume, demonstrating strong customer demand.
+Marmalade: Low sales volume but relatively high revenue, making it a product worth monitoring.
+Chocolate and Beer: Recorded comparatively low revenue despite reasonable sales volumes, suggesting lower revenue per unit.
+
+## IN ANALYSIS INSIGHTS OF SALES BY REGION
+
+The North region is the top contributor, generating 32.57% of total sales, demonstrating strong market presence and effective sales execution. The East region contributes 24.89%, showing healthy performance with potential to scale further and narrow the gap with the leading region.
+The South (21.57%) and West (20.97%) regions show relatively similar revenue contributions, indicating stable but comparatively weaker performance. This suggests opportunities to improve regional sales effectiveness and market penetration in these areas.
+Overall, sales are moderately concentrated, with the top two regions accounting for over half of total revenue. While this highlights strong regional performance, it also underscores the importance of reducing over-reliance on a single region by accelerating growth in underperforming markets
+
+## IN ANALYSIS INSIGHTS OF TOP 6 SHIP CITY PERFORMANCE
+
+New York emerges as the dominant contributor, significantly outperforming all other locations. Portland and Miami form a strong second tier, while Memphis, Chicago, and Milwaukee contribute comparatively smaller shares, indicating a steep revenue drop beyond the top three cities.
+we can scale up new york operations by Prioritizing service reliability, capacity expansion, and customer retention strategies while we accelerate growth in Portland and Miami by Investing in targeted marketing, faster delivery options, or partnership expansion to close the gap with New York. while we Diagnose the reason for underperformance in lower-tier cities..
+
+## IN ANALYSIS INSIGHTS OF TOP  CUSTOMER
+
+Company D tops the Top 10 customer list, contributing the highest share of total revenue and representing a critical key account. It is recommended to prioritize retention strategies for Company D,
+
+## IN ANALYSIS INSIGHTS OF SALES BY REP
+
+Nancy Freehafer led overall sales performance, generating $104,252.34 in revenue, with Anne Larsen closely behind at $93,858.33. These results indicate strong effectiveness among top-performing representatives and suggest that their sales approaches and account strategies may represent best practices for the broader team.
+
+<img width="972" height="544" alt="project 1c" src="https://github.com/user-attachments/assets/f67c8250-addb-4845-8ea1-fcecfa4c1fc8" />
+
+## IN ANALYSIS INSIGHTS OF SALES TREND REPORT
+
+February demonstrates a consistently lower sales turnover compared to other months. To address this seasonal dip, it is recommended to strengthen advertising efforts and introduce targeted promotional campaigns during February next year. These initiatives could help stimulate demand, improve customer engagement, and drive higher sales performance for the month.
+December records the highest sales contribution of the year, indicating strong seasonal demand. To further capitalize on this peak period in December next year, it is recommended to scale up inventory levels, intensify marketing and advertising campaigns, and introduce limited-time or premium product offerings. These actions can help maximize revenue, capture increased customer spending, and strengthen overall year-end performance.
+
+## IN ANALYSIS OF PAYMYMENT METHOD
+
+Cash and credit card are the dominant payment methods, indicating a strong customer preference for fast, convenient, and widely accessible transaction options. This reflects a healthy mix of traditional and digital payment adoption.
+However, a noticeable proportion of transactions is categorized as “(Blank)”, suggesting missing or unrecorded payment method data. This points to gaps in data capture—likely due to manual entry errors, system limitations, or incomplete point-of-sale processes.
+
+## IN ANALYSIS OF STATE SALES PERFORMANCE
+
+New York (NY) emerges as the top-performing state, generating the highest revenue, Oregon (OR), and Florida (FL) also show strong performance relative to other regions
+a significant number of states contribute low or negligible revenue, indicating limited market penetration or underdeveloped sales activity in those areas
+
+
+## RECOMMENDATION
+Reduce Salesperson Dependency
+ Assign multiple sales representatives to region with low salesperson and implement team-based account management .
+Leveraging Seasonal Peaks
+ Strengthen marketing campaigns and inventory planning ahead of peak months (June–December) to maximize revenue opportunities during high-demand periods.
+Customer Retention
+Develop loyalty programs and strategic partnerships with top-performing customers to maintain retention and increase lifetime value.
+Promote cross-selling and upselling strategies to encourage customers to purchase from multiple product categories, reducing reliance on one dominant product line.
+Implement Risk Management Strategy
+Identify customers, regions, or products with high dependency and create contingency plans to ensure stable revenue if performance declines
+Analyzing and replicating Nancy Freehafer’s sales approach across other regions to improve overall team performance.
+ Since December is the strongest month, increase marketing campaigns, stock availability, and promotional offers from October to December to maximize revenue.
+Promoting cross selling :Encourage customers to purchase across multiple product categories to increase average order value and reduce reliance on single-product sales.
+ Capitalize on strong-performing products in each region and introduce them strategically into other regions to increase market penetration.
+ Provide targeted support, incentives, and training for salespersons with lower revenue to improve productivity and balance performance across the team.
