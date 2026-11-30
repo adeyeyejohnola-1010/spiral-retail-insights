@@ -27,6 +27,10 @@ Decision-making is hindered by fragmented insights rather than a unified analyti
 
 my analysis addresses these challenges by consolidating critical data into a single, interactive platform, enabling stakeholders to identify performance gaps, mitigate risks, and uncover growth opportunities.
 
+## Objectives
+
+In this analysis, I aimed to: Evaluate sales performance across regions, customers, and products Identify top-performing and underperforming segments Analyze sales trends over time Provide data-driven recommendations for business growth
+
 ## Project Structure
 
 Pre-Analysis Board → Where I defined objectives and analytical approach
