@@ -95,17 +95,26 @@ a significant number of states contribute low or negligible revenue, indicating 
 
 
 ## RECOMMENDATION
-Reduce Salesperson Dependency
- Assign multiple sales representatives to region with low salesperson and implement team-based account management .
-Leveraging Seasonal Peaks
+## Reduce Salesperson Dependency
+
+Assigning multiple sales representatives to region with low salesperson and implement team-based account management .
+ 
+## Leveraging Seasonal Peaks
  Strengthen marketing campaigns and inventory planning ahead of peak months (June–December) to maximize revenue opportunities during high-demand periods.
-Customer Retention
+ 
+## Customer Retention
 Develop loyalty programs and strategic partnerships with top-performing customers to maintain retention and increase lifetime value.
 Promote cross-selling and upselling strategies to encourage customers to purchase from multiple product categories, reducing reliance on one dominant product line.
-Implement Risk Management Strategy
+
+## Implementing Risk Management Strategy
 Identify customers, regions, or products with high dependency and create contingency plans to ensure stable revenue if performance declines
+
 Analyzing and replicating Nancy Freehafer’s sales approach across other regions to improve overall team performance.
- Since December is the strongest month, increase marketing campaigns, stock availability, and promotional offers from October to December to maximize revenue.
-Promoting cross selling :Encourage customers to purchase across multiple product categories to increase average order value and reduce reliance on single-product sales.
- Capitalize on strong-performing products in each region and introduce them strategically into other regions to increase market penetration.
- Provide targeted support, incentives, and training for salespersons with lower revenue to improve productivity and balance performance across the team.
+
+December is the strongest month, increasing marketing campaigns, stock availability, and promotional offers from October to December to maximize revenue.
+
+Promoting cross selling : Encouragng customers to purchase across multiple product categories to increase average order value and reduce reliance on single-product sales.
+
+ Capitalizing on strong-performing products in each region and introduce them strategically into other regions to increase market penetration.
+ 
+ Providing targeted support, incentives, and training for salespersons with lower revenue to improve productivity and balance performance across the team.
